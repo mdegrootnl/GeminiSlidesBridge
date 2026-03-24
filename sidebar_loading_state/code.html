@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gemini Bridge - Generation Sidebar</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "inverse-primary": "#b2c5ff",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed-variant": "#0040a1",
+                        "surface": "#f6faff",
+                        "surface-container-highest": "#dfe3e8",
+                        "primary-fixed-dim": "#b2c5ff",
+                        "surface-container-low": "#f0f4f9",
+                        "on-tertiary-container": "#cbdbf4",
+                        "on-surface-variant": "#424654",
+                        "surface-container": "#eaeef3",
+                        "on-error": "#ffffff",
+                        "outline-variant": "#c3c6d6",
+                        "on-primary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-container": "#636262",
+                        "primary-fixed": "#dae2ff",
+                        "on-primary-container": "#ced9ff",
+                        "inverse-on-surface": "#edf1f6",
+                        "tertiary-container": "#516076",
+                        "secondary": "#5f5e5e",
+                        "on-background": "#171c20",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed-variant": "#474746",
+                        "surface-container-high": "#e4e9ed",
+                        "tertiary-fixed": "#d4e4fe",
+                        "background": "#f6faff",
+                        "secondary-fixed": "#e5e2e1",
+                        "error": "#ba1a1a",
+                        "outline": "#737785",
+                        "surface-bright": "#f6faff",
+                        "tertiary": "#39485d",
+                        "inverse-surface": "#2c3135",
+                        "on-primary-fixed": "#001847",
+                        "on-tertiary-fixed-variant": "#38485d",
+                        "on-surface": "#171c20",
+                        "primary-container": "#0b57d0",
+                        "surface-tint": "#0856cf",
+                        "on-tertiary-fixed": "#0c1c2f",
+                        "on-secondary-fixed": "#1b1b1c",
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "tertiary-fixed-dim": "#b8c8e1",
+                        "secondary-container": "#e2dfde",
+                        "primary": "#0041a2",
+                        "surface-variant": "#dfe3e8",
+                        "surface-dim": "#d6dadf"
+                    },
+                    fontFamily: {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .gemini-sparkle {
+            background: linear-gradient(135deg, #4285f4, #9b72cb, #d96570, #f4af44);
+            background-size: 200% 200%;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+<div class="flex h-screen w-full items-center justify-center bg-surface-container">
+<!-- Gemini Bridge SideNavBar -->
+<nav class="h-full w-80 bg-[#f0f4f9] dark:bg-slate-900 flex flex-col py-4 px-3 shadow-2xl relative">
+<!-- Header -->
+<div class="px-3 mb-8">
+<div class="flex items-center justify-between mb-1">
+<h1 class="text-md font-semibold text-[#171c20] dark:text-slate-100 font-headline">Gemini Bridge</h1>
+<span class="material-symbols-outlined text-primary text-lg" data-icon="magic_button">magic_button</span>
+</div>
+<p class="text-[11px] font-medium text-[#444746] dark:text-slate-400 font-label">The Intelligent Canvas</p>
+</div>
+<!-- Active Generation Content -->
+<div class="flex-1 flex flex-col px-3">
+<!-- Main Status Card -->
+<div class="bg-white dark:bg-slate-800 rounded-xl p-5 mb-6 shadow-sm border border-primary/5">
+<div class="flex items-center gap-3 mb-6">
+<div class="relative flex items-center justify-center">
+<div class="absolute h-10 w-10 gemini-sparkle opacity-20 blur-xl animate-pulse rounded-full"></div>
+<span class="material-symbols-outlined text-primary text-2xl relative" data-icon="settings_b_roll">settings_b_roll</span>
+</div>
+<div class="flex flex-col">
+<span class="text-sm font-semibold text-on-surface">Session Active</span>
+<span class="text-[11px] text-primary font-medium">Contacting Gemini Bridge...</span>
+</div>
+</div>
+<!-- Modern Progress Indicator -->
+<div class="relative pt-1">
+<div class="flex mb-2 items-center justify-between">
+<div>
+<span class="text-[10px] font-bold inline-block py-1 px-2 uppercase rounded-full text-primary bg-primary/10">
+                                    Overall Progress
+                                </span>
+</div>
+<div class="text-right">
+<span class="text-[11px] font-bold inline-block text-primary">
+                                    65%
+                                </span>
+</div>
+</div>
+<div class="overflow-hidden h-1.5 mb-4 text-xs flex rounded-full bg-surface-container-highest">
+<div class="shadow-none flex flex-col text-center whitespace-nowrap text-white justify-center gemini-sparkle transition-all duration-700" style="width:65%"></div>
+</div>
+</div>
+</div>
+<!-- Progress Steps -->
+<div class="space-y-1">
+<h3 class="text-[11px] font-bold text-outline uppercase tracking-widest mb-3 px-1">Pipeline Status</h3>
+<!-- Step 1: Completed -->
+<div class="flex items-center gap-3 p-3 rounded-lg hover:bg-white/40 transition-all duration-300">
+<div class="h-6 w-6 rounded-full bg-emerald-100 dark:bg-emerald-900/30 flex items-center justify-center">
+<span class="material-symbols-outlined text-emerald-600 text-[16px] font-bold" data-icon="check">check</span>
+</div>
+<span class="text-sm font-medium text-on-surface/70">Synchronizing Theme</span>
+</div>
+<!-- Step 2: Completed -->
+<div class="flex items-center gap-3 p-3 rounded-lg hover:bg-white/40 transition-all duration-300">
+<div class="h-6 w-6 rounded-full bg-emerald-100 dark:bg-emerald-900/30 flex items-center justify-center">
+<span class="material-symbols-outlined text-emerald-600 text-[16px] font-bold" data-icon="check">check</span>
+</div>
+<span class="text-sm font-medium text-on-surface/70">Generating Outline</span>
+</div>
+<!-- Step 3: Active -->
+<div class="flex items-center gap-3 p-3 rounded-lg bg-white dark:bg-slate-800 shadow-sm border border-primary/10">
+<div class="h-6 w-6 rounded-full bg-primary/10 flex items-center justify-center overflow-hidden">
+<div class="w-3 h-3 border-2 border-primary border-t-transparent rounded-full animate-spin"></div>
+</div>
+<span class="text-sm font-bold text-on-surface">Building Slides...</span>
+</div>
+<!-- Step 4: Pending -->
+<div class="flex items-center gap-3 p-3 rounded-lg opacity-40">
+<div class="h-6 w-6 rounded-full bg-surface-container-highest flex items-center justify-center">
+<span class="material-symbols-outlined text-outline text-[16px]" data-icon="pending">pending</span>
+</div>
+<span class="text-sm font-medium text-on-surface">Finalizing Presentation</span>
+</div>
+</div>
+</div>
+<!-- Footer / Control -->
+<div class="mt-auto px-3 py-4 space-y-3">
+<button class="w-full flex items-center justify-center gap-2 py-3 rounded-lg bg-secondary-container text-on-secondary-container text-sm font-semibold hover:bg-surface-container-highest transition-all duration-200">
+<span class="material-symbols-outlined text-[18px]" data-icon="pause">pause</span>
+                    Pause Generation
+                </button>
+<div class="flex items-center justify-center gap-2">
+<div class="w-1.5 h-1.5 rounded-full bg-emerald-500"></div>
+<span class="text-[10px] text-outline font-medium">Cloud processing via Gemini Ultra 1.5</span>
+</div>
+</div>
+</nav>
+</div>
+</body></html>

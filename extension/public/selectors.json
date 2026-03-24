@@ -1,0 +1,41 @@
+{
+    "version": "0.1.0",
+    "selectors": {
+        "prompt_input": {
+            "id": "prompt_input",
+            "description": "Main chat input area",
+            "levels": {
+                "2": "div[role=\"textbox\"], rich-textarea div[contenteditable=\"true\"]",
+                "3": "main form div[contenteditable=\"true\"]",
+                "5": ".ql-editor"
+            }
+        },
+        "send_button": {
+            "id": "send_button",
+            "description": "Button to submit the prompt",
+            "levels": {
+                "2": "button[aria-label=\"Send message\"], button[aria-label=\"Submit\"]",
+                "3": "button[aria-label*=\"Send message\" i], button[aria-label*=\"Submit\" i]",
+                "4": "button:has(mat-icon[fonticon=\"send\"]), button:has(mat-icon[data-mat-icon-name=\"send\"])",
+                "5": "button.send-button:not(.stop)"
+            }
+        },
+        "stop_button": {
+            "id": "stop_button",
+            "description": "Button to stop generation",
+            "levels": {
+                "1": "button.send-button.stop, button[aria-label=\"Stop response\"]",
+                "2": "button[aria-label*=\"Stop response\" i], button[aria-label*=\"Stop\" i]"
+            }
+        },
+        "responses": {
+            "id": "responses",
+            "description": "All model response blocks",
+            "levels": {
+                "1": "model-response, [data-message-author=\"model\"]",
+                "2": "[data-test-id=\"model-response\"], [aria-label*=\"Response\" i]",
+                "3": ".model-response-text, .response-content, .model-response"
+            }
+        }
+    }
+}

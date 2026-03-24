@@ -1,0 +1,43 @@
+{
+  "manifest_version": 3,
+  "name": "Gemini Slides Bridge",
+  "version": "0.1.0",
+  "description": "Bridge between Google Slides and Gemini.",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://docs.google.com/presentation/*",
+    "https://gemini.google.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://docs.google.com/presentation/*",
+        "https://gemini.google.com/*"
+      ],
+      "js": [
+        "content_script.js"
+      ]
+    }
+  ],
+  "action": {
+    "default_popup": "index.html"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "selectors.json"
+      ],
+      "matches": [
+        "https://docs.google.com/*",
+        "https://gemini.google.com/*"
+      ]
+    }
+  ]
+}

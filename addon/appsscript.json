@@ -1,0 +1,25 @@
+{
+  "timeZone": "Europe/Brussels",
+  "dependencies": {
+  },
+  "exceptionLogging": "STACKDRIVER",
+  "runtimeVersion": "V8",
+  "oauthScopes": [
+    "https://www.googleapis.com/auth/presentations.currentonly",
+    "https://www.googleapis.com/auth/presentations",
+    "https://www.googleapis.com/auth/script.container.ui"
+  ],
+  "addOns": {
+    "common": {
+      "name": "Gemini Slides Bridge",
+      "logoUrl": "https://www.gstatic.com/images/branding/product/1x/slides_64dp.png",
+      "useLocaleFromApp": true
+    },
+    "slides": {
+      "homepageTrigger": {
+        "runFunction": "showSidebar",
+        "enabled": true
+      }
+    }
+  }
+}

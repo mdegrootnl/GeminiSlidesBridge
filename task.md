@@ -1,0 +1,21 @@
+# Google Slides Plugin using Gemini Web (No API Key)
+
+- [x] Analyze the current repositories (`presenton` and `GeminiPowerTools`).
+- [x] Determine feasibility of combining Presenton's slide generation logic with GeminiPowerTools' web scraping.
+- [x] Design the architecture for a Google Slides plugin that communicates with the Chrome Extension.
+- [x] Write the Implementation Plan detailing the proposed architecture, data flow, and necessary components.
+- [x] Notify the user with the feasibility advice and the designed implementation plan.
+- [x] Create Functional Design Document.
+- [x] Create Architecture Document.
+- [x] List specific slide manipulation options from Presenton into Functional Design.
+- [x] Review Claude PowerPoint plugin features and integrate relevant advanced capabilities into Functional Design.
+- [x] Review Gamma.app features and integrate relevant advanced capabilities into Functional Design.
+- [x] Integrate Nano Banana (Bespoke Imagery) and Gemini Multimodal (Sketch-to-Slide) capabilities into design docs.
+- [x] Research and document open-source dependencies (Chart.js, Mermaid) for MBB-style corporate charting.
+- [x] Review Napkin.ai features and integrate 'Highlight-to-Diagram' text visualization.
+- [x] Prioritize editable native diagrams via Chrome Extension coordinate mapping over flat images.
+- [x] Create and refine Product Backlog enforcing vertically-sliced, testable milestones.
+- [ ] Initialize the new repository or configure existing repositories.
+- [ ] Develop the Google Apps Script Add-on.
+- [ ] Develop/Extend the Chrome Extension bridge.
+- [ ] Perform end-to-end testing.

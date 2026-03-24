@@ -1,0 +1,2796 @@
+{
+  "themeName": "Corporate Theme",
+  "layouts": [
+    {
+      "name": "slideLayout1",
+      "placeholders": [
+        {
+          "type": "ctrTitle",
+          "idx": 0
+        },
+        {
+          "type": "subTitle",
+          "idx": 1
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout1\" with content: ctrTitle, subTitle"
+    },
+    {
+      "name": "slideLayout2",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout2\" with content: title"
+    },
+    {
+      "name": "slideLayout3",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "body",
+          "idx": 1
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout3\" with content: title, body"
+    },
+    {
+      "name": "slideLayout4",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "body",
+          "idx": 1
+        },
+        {
+          "type": "body",
+          "idx": 2
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout4\" with content: title, body, body"
+    },
+    {
+      "name": "slideLayout8",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "subTitle",
+          "idx": 1
+        },
+        {
+          "type": "body",
+          "idx": 2
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout8\" with content: title, subTitle, body"
+    },
+    {
+      "name": "slideLayout9",
+      "placeholders": [
+        {
+          "type": "body",
+          "idx": 1
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout9\" with content: body"
+    },
+    {
+      "name": "slideLayout11",
+      "placeholders": [],
+      "visualDescription": "Layout \"slideLayout11\" with content: "
+    },
+    {
+      "name": "slideLayout12",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "subTitle",
+          "idx": 1
+        },
+        {
+          "type": "body",
+          "idx": 2
+        },
+        {
+          "type": "pic",
+          "idx": 3
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout12\" with content: title, subTitle, body, pic"
+    },
+    {
+      "name": "slideLayout14",
+      "placeholders": [
+        {
+          "type": "subTitle",
+          "idx": 1
+        },
+        {
+          "type": "body",
+          "idx": 2
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout14\" with content: subTitle, body"
+    },
+    {
+      "name": "slideLayout15",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "title",
+          "idx": 2
+        },
+        {
+          "type": "body",
+          "idx": 1
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout15\" with content: title, title, body"
+    },
+    {
+      "name": "slideLayout17",
+      "placeholders": [
+        {
+          "type": "subTitle",
+          "idx": 1
+        },
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "subTitle",
+          "idx": 2
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout17\" with content: subTitle, title, subTitle"
+    },
+    {
+      "name": "slideLayout34",
+      "placeholders": [
+        {
+          "type": "body",
+          "idx": 1
+        },
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "subTitle",
+          "idx": 2
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout34\" with content: body, title, subTitle"
+    },
+    {
+      "name": "slideLayout36",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "subTitle",
+          "idx": 1
+        },
+        {
+          "type": "body",
+          "idx": 2
+        },
+        {
+          "type": "subTitle",
+          "idx": 3
+        },
+        {
+          "type": "body",
+          "idx": 4
+        },
+        {
+          "type": "subTitle",
+          "idx": 5
+        },
+        {
+          "type": "body",
+          "idx": 6
+        },
+        {
+          "type": "subTitle",
+          "idx": 7
+        },
+        {
+          "type": "body",
+          "idx": 8
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout36\" with content: title, subTitle, body, subTitle, body, subTitle, body, subTitle, body"
+    },
+    {
+      "name": "slideLayout37",
+      "placeholders": [
+        {
+          "type": "pic",
+          "idx": 2
+        },
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "subTitle",
+          "idx": 1
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout37\" with content: pic, title, subTitle"
+    },
+    {
+      "name": "slideLayout39",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "title",
+          "idx": 2
+        },
+        {
+          "type": "body",
+          "idx": 1
+        },
+        {
+          "type": "pic",
+          "idx": 3
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout39\" with content: title, title, body, pic"
+    },
+    {
+      "name": "slideLayout40",
+      "placeholders": [
+        {
+          "type": "pic",
+          "idx": 2
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout40\" with content: pic"
+    },
+    {
+      "name": "slideLayout42",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "pic",
+          "idx": 2
+        },
+        {
+          "type": "pic",
+          "idx": 3
+        },
+        {
+          "type": "pic",
+          "idx": 4
+        },
+        {
+          "type": "pic",
+          "idx": 5
+        },
+        {
+          "type": "pic",
+          "idx": 6
+        },
+        {
+          "type": "pic",
+          "idx": 7
+        },
+        {
+          "type": "title",
+          "idx": 8
+        },
+        {
+          "type": "title",
+          "idx": 9
+        },
+        {
+          "type": "title",
+          "idx": 13
+        },
+        {
+          "type": "title",
+          "idx": 14
+        },
+        {
+          "type": "title",
+          "idx": 15
+        },
+        {
+          "type": "title",
+          "idx": 16
+        },
+        {
+          "type": "title",
+          "idx": 17
+        },
+        {
+          "type": "title",
+          "idx": 18
+        },
+        {
+          "type": "title",
+          "idx": 19
+        },
+        {
+          "type": "title",
+          "idx": 20
+        },
+        {
+          "type": "title",
+          "idx": 21
+        },
+        {
+          "type": "title",
+          "idx": 22
+        },
+        {
+          "type": "pic",
+          "idx": 23
+        },
+        {
+          "type": "pic",
+          "idx": 24
+        },
+        {
+          "type": "pic",
+          "idx": 25
+        },
+        {
+          "type": "pic",
+          "idx": 26
+        },
+        {
+          "type": "pic",
+          "idx": 27
+        },
+        {
+          "type": "pic",
+          "idx": 28
+        },
+        {
+          "type": "title",
+          "idx": 29
+        },
+        {
+          "type": "title",
+          "idx": 30
+        },
+        {
+          "type": "title",
+          "idx": 31
+        },
+        {
+          "type": "title",
+          "idx": 32
+        },
+        {
+          "type": "title",
+          "idx": 33
+        },
+        {
+          "type": "title",
+          "idx": 34
+        },
+        {
+          "type": "title",
+          "idx": 35
+        },
+        {
+          "type": "title",
+          "idx": 36
+        },
+        {
+          "type": "title",
+          "idx": 37
+        },
+        {
+          "type": "title",
+          "idx": 38
+        },
+        {
+          "type": "title",
+          "idx": 39
+        },
+        {
+          "type": "title",
+          "idx": 40
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout42\" with content: title, pic, pic, pic, pic, pic, pic, title, title, title, title, title, title, title, title, title, title, title, title, pic, pic, pic, pic, pic, pic, title, title, title, title, title, title, title, title, title, title, title, title"
+    },
+    {
+      "name": "slideLayout43",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "pic",
+          "idx": 2
+        },
+        {
+          "type": "title",
+          "idx": 3
+        },
+        {
+          "type": "title",
+          "idx": 4
+        },
+        {
+          "type": "pic",
+          "idx": 5
+        },
+        {
+          "type": "title",
+          "idx": 6
+        },
+        {
+          "type": "title",
+          "idx": 7
+        },
+        {
+          "type": "pic",
+          "idx": 8
+        },
+        {
+          "type": "title",
+          "idx": 9
+        },
+        {
+          "type": "title",
+          "idx": 13
+        },
+        {
+          "type": "pic",
+          "idx": 14
+        },
+        {
+          "type": "title",
+          "idx": 15
+        },
+        {
+          "type": "title",
+          "idx": 16
+        },
+        {
+          "type": "pic",
+          "idx": 17
+        },
+        {
+          "type": "title",
+          "idx": 18
+        },
+        {
+          "type": "title",
+          "idx": 19
+        },
+        {
+          "type": "pic",
+          "idx": 20
+        },
+        {
+          "type": "title",
+          "idx": 21
+        },
+        {
+          "type": "title",
+          "idx": 22
+        },
+        {
+          "type": "pic",
+          "idx": 23
+        },
+        {
+          "type": "title",
+          "idx": 24
+        },
+        {
+          "type": "title",
+          "idx": 25
+        },
+        {
+          "type": "pic",
+          "idx": 26
+        },
+        {
+          "type": "title",
+          "idx": 27
+        },
+        {
+          "type": "title",
+          "idx": 28
+        },
+        {
+          "type": "pic",
+          "idx": 29
+        },
+        {
+          "type": "title",
+          "idx": 30
+        },
+        {
+          "type": "title",
+          "idx": 31
+        },
+        {
+          "type": "pic",
+          "idx": 32
+        },
+        {
+          "type": "title",
+          "idx": 33
+        },
+        {
+          "type": "title",
+          "idx": 34
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout43\" with content: title, pic, title, title, pic, title, title, pic, title, title, pic, title, title, pic, title, title, pic, title, title, pic, title, title, pic, title, title, pic, title, title, pic, title, title"
+    },
+    {
+      "name": "slideLayout44",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "body",
+          "idx": 1
+        },
+        {
+          "type": "body",
+          "idx": 2
+        },
+        {
+          "type": "body",
+          "idx": 3
+        },
+        {
+          "type": "title",
+          "idx": 4
+        },
+        {
+          "type": "title",
+          "idx": 5
+        },
+        {
+          "type": "title",
+          "idx": 6
+        },
+        {
+          "type": "title",
+          "idx": 7
+        },
+        {
+          "type": "title",
+          "idx": 8
+        },
+        {
+          "type": "title",
+          "idx": 9
+        },
+        {
+          "type": "body",
+          "idx": 13
+        },
+        {
+          "type": "title",
+          "idx": 14
+        },
+        {
+          "type": "title",
+          "idx": 15
+        },
+        {
+          "type": "body",
+          "idx": 16
+        },
+        {
+          "type": "title",
+          "idx": 17
+        },
+        {
+          "type": "title",
+          "idx": 18
+        },
+        {
+          "type": "body",
+          "idx": 19
+        },
+        {
+          "type": "title",
+          "idx": 20
+        },
+        {
+          "type": "title",
+          "idx": 21
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout44\" with content: title, body, body, body, title, title, title, title, title, title, body, title, title, body, title, title, body, title, title"
+    },
+    {
+      "name": "slideLayout45",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "body",
+          "idx": 1
+        },
+        {
+          "type": "body",
+          "idx": 2
+        },
+        {
+          "type": "title",
+          "idx": 3
+        },
+        {
+          "type": "title",
+          "idx": 4
+        },
+        {
+          "type": "title",
+          "idx": 5
+        },
+        {
+          "type": "title",
+          "idx": 6
+        },
+        {
+          "type": "body",
+          "idx": 7
+        },
+        {
+          "type": "title",
+          "idx": 8
+        },
+        {
+          "type": "title",
+          "idx": 9
+        },
+        {
+          "type": "body",
+          "idx": 13
+        },
+        {
+          "type": "title",
+          "idx": 14
+        },
+        {
+          "type": "title",
+          "idx": 15
+        },
+        {
+          "type": "body",
+          "idx": 16
+        },
+        {
+          "type": "title",
+          "idx": 17
+        },
+        {
+          "type": "title",
+          "idx": 18
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout45\" with content: title, body, body, title, title, title, title, body, title, title, body, title, title, body, title, title"
+    },
+    {
+      "name": "slideLayout46",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "body",
+          "idx": 1
+        },
+        {
+          "type": "body",
+          "idx": 2
+        },
+        {
+          "type": "title",
+          "idx": 3
+        },
+        {
+          "type": "title",
+          "idx": 4
+        },
+        {
+          "type": "title",
+          "idx": 5
+        },
+        {
+          "type": "title",
+          "idx": 6
+        },
+        {
+          "type": "body",
+          "idx": 7
+        },
+        {
+          "type": "title",
+          "idx": 8
+        },
+        {
+          "type": "title",
+          "idx": 9
+        },
+        {
+          "type": "body",
+          "idx": 13
+        },
+        {
+          "type": "title",
+          "idx": 14
+        },
+        {
+          "type": "title",
+          "idx": 15
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout46\" with content: title, body, body, title, title, title, title, body, title, title, body, title, title"
+    },
+    {
+      "name": "slideLayout47",
+      "placeholders": [
+        {
+          "type": "pic",
+          "idx": 2
+        },
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "body",
+          "idx": 1
+        },
+        {
+          "type": "title",
+          "idx": 3
+        },
+        {
+          "type": "body",
+          "idx": 4
+        },
+        {
+          "type": "title",
+          "idx": 5
+        },
+        {
+          "type": "body",
+          "idx": 6
+        },
+        {
+          "type": "body",
+          "idx": 7
+        },
+        {
+          "type": "body",
+          "idx": 8
+        },
+        {
+          "type": "body",
+          "idx": 9
+        },
+        {
+          "type": "subTitle",
+          "idx": 13
+        },
+        {
+          "type": "title",
+          "idx": 14
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout47\" with content: pic, title, body, title, body, title, body, body, body, body, subTitle, title"
+    },
+    {
+      "name": "slideLayout48",
+      "placeholders": [
+        {
+          "type": "pic",
+          "idx": 2
+        },
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "body",
+          "idx": 1
+        },
+        {
+          "type": "title",
+          "idx": 3
+        },
+        {
+          "type": "body",
+          "idx": 4
+        },
+        {
+          "type": "title",
+          "idx": 5
+        },
+        {
+          "type": "body",
+          "idx": 6
+        },
+        {
+          "type": "body",
+          "idx": 7
+        },
+        {
+          "type": "subTitle",
+          "idx": 8
+        },
+        {
+          "type": "title",
+          "idx": 9
+        },
+        {
+          "type": "body",
+          "idx": 13
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout48\" with content: pic, title, body, title, body, title, body, body, subTitle, title, body"
+    },
+    {
+      "name": "slideLayout49",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "pic",
+          "idx": 2
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout49\" with content: title, pic"
+    },
+    {
+      "name": "slideLayout50",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "body",
+          "idx": 1
+        },
+        {
+          "type": "subTitle",
+          "idx": 2
+        },
+        {
+          "type": "pic",
+          "idx": 3
+        },
+        {
+          "type": "subTitle",
+          "idx": 4
+        },
+        {
+          "type": "body",
+          "idx": 5
+        },
+        {
+          "type": "subTitle",
+          "idx": 6
+        },
+        {
+          "type": "pic",
+          "idx": 7
+        },
+        {
+          "type": "subTitle",
+          "idx": 8
+        },
+        {
+          "type": "body",
+          "idx": 9
+        },
+        {
+          "type": "subTitle",
+          "idx": 13
+        },
+        {
+          "type": "pic",
+          "idx": 14
+        },
+        {
+          "type": "subTitle",
+          "idx": 15
+        },
+        {
+          "type": "body",
+          "idx": 16
+        },
+        {
+          "type": "subTitle",
+          "idx": 17
+        },
+        {
+          "type": "pic",
+          "idx": 18
+        },
+        {
+          "type": "subTitle",
+          "idx": 19
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout50\" with content: title, body, subTitle, pic, subTitle, body, subTitle, pic, subTitle, body, subTitle, pic, subTitle, body, subTitle, pic, subTitle"
+    },
+    {
+      "name": "slideLayout51",
+      "placeholders": [
+        {
+          "type": "body",
+          "idx": 1
+        },
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "subTitle",
+          "idx": 2
+        },
+        {
+          "type": "pic",
+          "idx": 3
+        },
+        {
+          "type": "subTitle",
+          "idx": 4
+        },
+        {
+          "type": "pic",
+          "idx": 5
+        },
+        {
+          "type": "body",
+          "idx": 6
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout51\" with content: body, title, subTitle, pic, subTitle, pic, body"
+    },
+    {
+      "name": "slideLayout52",
+      "placeholders": [
+        {
+          "type": "body",
+          "idx": 1
+        },
+        {
+          "type": "body",
+          "idx": 2
+        },
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "subTitle",
+          "idx": 3
+        },
+        {
+          "type": "subTitle",
+          "idx": 4
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout52\" with content: body, body, title, subTitle, subTitle"
+    },
+    {
+      "name": "slideLayout53",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "body",
+          "idx": 1
+        },
+        {
+          "type": "subTitle",
+          "idx": 2
+        },
+        {
+          "type": "subTitle",
+          "idx": 3
+        },
+        {
+          "type": "body",
+          "idx": 4
+        },
+        {
+          "type": "subTitle",
+          "idx": 5
+        },
+        {
+          "type": "subTitle",
+          "idx": 6
+        },
+        {
+          "type": "body",
+          "idx": 7
+        },
+        {
+          "type": "subTitle",
+          "idx": 8
+        },
+        {
+          "type": "subTitle",
+          "idx": 9
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout53\" with content: title, body, subTitle, subTitle, body, subTitle, subTitle, body, subTitle, subTitle"
+    },
+    {
+      "name": "slideLayout54",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "body",
+          "idx": 1
+        },
+        {
+          "type": "subTitle",
+          "idx": 2
+        },
+        {
+          "type": "subTitle",
+          "idx": 3
+        },
+        {
+          "type": "body",
+          "idx": 4
+        },
+        {
+          "type": "subTitle",
+          "idx": 5
+        },
+        {
+          "type": "subTitle",
+          "idx": 6
+        },
+        {
+          "type": "body",
+          "idx": 7
+        },
+        {
+          "type": "subTitle",
+          "idx": 8
+        },
+        {
+          "type": "subTitle",
+          "idx": 9
+        },
+        {
+          "type": "subTitle",
+          "idx": 13
+        },
+        {
+          "type": "subTitle",
+          "idx": 14
+        },
+        {
+          "type": "body",
+          "idx": 15
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout54\" with content: title, body, subTitle, subTitle, body, subTitle, subTitle, body, subTitle, subTitle, subTitle, subTitle, body"
+    },
+    {
+      "name": "slideLayout55",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "subTitle",
+          "idx": 1
+        },
+        {
+          "type": "body",
+          "idx": 2
+        },
+        {
+          "type": "subTitle",
+          "idx": 3
+        },
+        {
+          "type": "body",
+          "idx": 4
+        },
+        {
+          "type": "subTitle",
+          "idx": 5
+        },
+        {
+          "type": "body",
+          "idx": 6
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout55\" with content: title, subTitle, body, subTitle, body, subTitle, body"
+    },
+    {
+      "name": "slideLayout56",
+      "placeholders": [
+        {
+          "type": "body",
+          "idx": 1
+        },
+        {
+          "type": "pic",
+          "idx": 2
+        },
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "subTitle",
+          "idx": 3
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout56\" with content: body, pic, title, subTitle"
+    },
+    {
+      "name": "slideLayout57",
+      "placeholders": [
+        {
+          "type": "body",
+          "idx": 1
+        },
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "pic",
+          "idx": 2
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout57\" with content: body, title, pic"
+    },
+    {
+      "name": "slideLayout58",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "body",
+          "idx": 1
+        },
+        {
+          "type": "subTitle",
+          "idx": 2
+        },
+        {
+          "type": "body",
+          "idx": 3
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout58\" with content: title, body, subTitle, body"
+    },
+    {
+      "name": "slideLayout59",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "subTitle",
+          "idx": 1
+        },
+        {
+          "type": "body",
+          "idx": 2
+        },
+        {
+          "type": "subTitle",
+          "idx": 3
+        },
+        {
+          "type": "body",
+          "idx": 4
+        },
+        {
+          "type": "body",
+          "idx": 5
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout59\" with content: title, subTitle, body, subTitle, body, body"
+    },
+    {
+      "name": "slideLayout60",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "subTitle",
+          "idx": 1
+        },
+        {
+          "type": "body",
+          "idx": 2
+        },
+        {
+          "type": "subTitle",
+          "idx": 3
+        },
+        {
+          "type": "body",
+          "idx": 4
+        },
+        {
+          "type": "subTitle",
+          "idx": 5
+        },
+        {
+          "type": "body",
+          "idx": 6
+        },
+        {
+          "type": "body",
+          "idx": 7
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout60\" with content: title, subTitle, body, subTitle, body, subTitle, body, body"
+    },
+    {
+      "name": "slideLayout61",
+      "placeholders": [
+        {
+          "type": "subTitle",
+          "idx": 1
+        },
+        {
+          "type": "body",
+          "idx": 2
+        },
+        {
+          "type": "subTitle",
+          "idx": 3
+        },
+        {
+          "type": "pic",
+          "idx": 4
+        },
+        {
+          "type": "subTitle",
+          "idx": 5
+        },
+        {
+          "type": "body",
+          "idx": 6
+        },
+        {
+          "type": "subTitle",
+          "idx": 7
+        },
+        {
+          "type": "body",
+          "idx": 8
+        },
+        {
+          "type": "subTitle",
+          "idx": 9
+        },
+        {
+          "type": "body",
+          "idx": 13
+        },
+        {
+          "type": "subTitle",
+          "idx": 14
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout61\" with content: subTitle, body, subTitle, pic, subTitle, body, subTitle, body, subTitle, body, subTitle"
+    },
+    {
+      "name": "slideLayout62",
+      "placeholders": [
+        {
+          "type": "subTitle",
+          "idx": 1
+        },
+        {
+          "type": "pic",
+          "idx": 2
+        },
+        {
+          "type": "subTitle",
+          "idx": 3
+        },
+        {
+          "type": "body",
+          "idx": 4
+        },
+        {
+          "type": "subTitle",
+          "idx": 5
+        },
+        {
+          "type": "subTitle",
+          "idx": 6
+        },
+        {
+          "type": "body",
+          "idx": 7
+        },
+        {
+          "type": "subTitle",
+          "idx": 8
+        },
+        {
+          "type": "body",
+          "idx": 9
+        },
+        {
+          "type": "subTitle",
+          "idx": 13
+        },
+        {
+          "type": "body",
+          "idx": 14
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout62\" with content: subTitle, pic, subTitle, body, subTitle, subTitle, body, subTitle, body, subTitle, body"
+    },
+    {
+      "name": "slideLayout63",
+      "placeholders": [
+        {
+          "type": "body",
+          "idx": 1
+        },
+        {
+          "type": "subTitle",
+          "idx": 2
+        },
+        {
+          "type": "body",
+          "idx": 3
+        },
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "body",
+          "idx": 4
+        },
+        {
+          "type": "subTitle",
+          "idx": 5
+        },
+        {
+          "type": "subTitle",
+          "idx": 6
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout63\" with content: body, subTitle, body, title, body, subTitle, subTitle"
+    },
+    {
+      "name": "slideLayout64",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "body",
+          "idx": 1
+        },
+        {
+          "type": "subTitle",
+          "idx": 2
+        },
+        {
+          "type": "title",
+          "idx": 3
+        },
+        {
+          "type": "body",
+          "idx": 4
+        },
+        {
+          "type": "title",
+          "idx": 5
+        },
+        {
+          "type": "body",
+          "idx": 6
+        },
+        {
+          "type": "title",
+          "idx": 7
+        },
+        {
+          "type": "body",
+          "idx": 8
+        },
+        {
+          "type": "title",
+          "idx": 9
+        },
+        {
+          "type": "body",
+          "idx": 13
+        },
+        {
+          "type": "title",
+          "idx": 14
+        },
+        {
+          "type": "body",
+          "idx": 15
+        },
+        {
+          "type": "subTitle",
+          "idx": 16
+        },
+        {
+          "type": "title",
+          "idx": 17
+        },
+        {
+          "type": "body",
+          "idx": 18
+        },
+        {
+          "type": "title",
+          "idx": 19
+        },
+        {
+          "type": "body",
+          "idx": 20
+        },
+        {
+          "type": "title",
+          "idx": 21
+        },
+        {
+          "type": "body",
+          "idx": 22
+        },
+        {
+          "type": "title",
+          "idx": 23
+        },
+        {
+          "type": "body",
+          "idx": 24
+        },
+        {
+          "type": "title",
+          "idx": 25
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout64\" with content: title, body, subTitle, title, body, title, body, title, body, title, body, title, body, subTitle, title, body, title, body, title, body, title, body, title"
+    },
+    {
+      "name": "slideLayout65",
+      "placeholders": [
+        {
+          "type": "body",
+          "idx": 1
+        },
+        {
+          "type": "subTitle",
+          "idx": 2
+        },
+        {
+          "type": "body",
+          "idx": 3
+        },
+        {
+          "type": "subTitle",
+          "idx": 4
+        },
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "subTitle",
+          "idx": 5
+        },
+        {
+          "type": "body",
+          "idx": 6
+        },
+        {
+          "type": "subTitle",
+          "idx": 7
+        },
+        {
+          "type": "body",
+          "idx": 8
+        },
+        {
+          "type": "subTitle",
+          "idx": 9
+        },
+        {
+          "type": "pic",
+          "idx": 13
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout65\" with content: body, subTitle, body, subTitle, title, subTitle, body, subTitle, body, subTitle, pic"
+    },
+    {
+      "name": "slideLayout66",
+      "placeholders": [
+        {
+          "type": "body",
+          "idx": 1
+        },
+        {
+          "type": "subTitle",
+          "idx": 2
+        },
+        {
+          "type": "body",
+          "idx": 3
+        },
+        {
+          "type": "subTitle",
+          "idx": 4
+        },
+        {
+          "type": "body",
+          "idx": 5
+        },
+        {
+          "type": "subTitle",
+          "idx": 6
+        },
+        {
+          "type": "body",
+          "idx": 7
+        },
+        {
+          "type": "subTitle",
+          "idx": 8
+        },
+        {
+          "type": "body",
+          "idx": 9
+        },
+        {
+          "type": "subTitle",
+          "idx": 13
+        },
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "subTitle",
+          "idx": 14
+        },
+        {
+          "type": "subTitle",
+          "idx": 15
+        },
+        {
+          "type": "pic",
+          "idx": 16
+        },
+        {
+          "type": "subTitle",
+          "idx": 17
+        },
+        {
+          "type": "body",
+          "idx": 18
+        },
+        {
+          "type": "pic",
+          "idx": 19
+        },
+        {
+          "type": "subTitle",
+          "idx": 20
+        },
+        {
+          "type": "body",
+          "idx": 21
+        },
+        {
+          "type": "body",
+          "idx": 22
+        },
+        {
+          "type": "body",
+          "idx": 23
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout66\" with content: body, subTitle, body, subTitle, body, subTitle, body, subTitle, body, subTitle, title, subTitle, subTitle, pic, subTitle, body, pic, subTitle, body, body, body"
+    },
+    {
+      "name": "slideLayout67",
+      "placeholders": [
+        {
+          "type": "body",
+          "idx": 1
+        },
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "subTitle",
+          "idx": 2
+        },
+        {
+          "type": "body",
+          "idx": 3
+        },
+        {
+          "type": "subTitle",
+          "idx": 4
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout67\" with content: body, title, subTitle, body, subTitle"
+    },
+    {
+      "name": "slideLayout79",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "subTitle",
+          "idx": 1
+        },
+        {
+          "type": "body",
+          "idx": 2
+        },
+        {
+          "type": "body",
+          "idx": 3
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout79\" with content: title, subTitle, body, body"
+    },
+    {
+      "name": "slideLayout94",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "subTitle",
+          "idx": 1
+        },
+        {
+          "type": "body",
+          "idx": 2
+        },
+        {
+          "type": "subTitle",
+          "idx": 3
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout94\" with content: title, subTitle, body, subTitle"
+    },
+    {
+      "name": "slideLayout96",
+      "placeholders": [
+        {
+          "type": "body",
+          "idx": 1
+        },
+        {
+          "type": "subTitle",
+          "idx": 2
+        },
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "subTitle",
+          "idx": 3
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout96\" with content: body, subTitle, title, subTitle"
+    },
+    {
+      "name": "slideLayout99",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "body",
+          "idx": 1
+        },
+        {
+          "type": "body",
+          "idx": 2
+        },
+        {
+          "type": "subTitle",
+          "idx": 3
+        },
+        {
+          "type": "body",
+          "idx": 4
+        },
+        {
+          "type": "subTitle",
+          "idx": 5
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout99\" with content: title, body, body, subTitle, body, subTitle"
+    },
+    {
+      "name": "slideLayout100",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "subTitle",
+          "idx": 1
+        },
+        {
+          "type": "title",
+          "idx": 2
+        },
+        {
+          "type": "body",
+          "idx": 3
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout100\" with content: title, subTitle, title, body"
+    },
+    {
+      "name": "slideLayout102",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "subTitle",
+          "idx": 1
+        },
+        {
+          "type": "body",
+          "idx": 2
+        },
+        {
+          "type": "body",
+          "idx": 3
+        },
+        {
+          "type": "body",
+          "idx": 4
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout102\" with content: title, subTitle, body, body, body"
+    },
+    {
+      "name": "slideLayout103",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "subTitle",
+          "idx": 1
+        },
+        {
+          "type": "body",
+          "idx": 2
+        },
+        {
+          "type": "subTitle",
+          "idx": 3
+        },
+        {
+          "type": "body",
+          "idx": 4
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout103\" with content: title, subTitle, body, subTitle, body"
+    },
+    {
+      "name": "slideLayout107",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "body",
+          "idx": 1
+        },
+        {
+          "type": "subTitle",
+          "idx": 2
+        },
+        {
+          "type": "subTitle",
+          "idx": 3
+        },
+        {
+          "type": "body",
+          "idx": 4
+        },
+        {
+          "type": "subTitle",
+          "idx": 5
+        },
+        {
+          "type": "subTitle",
+          "idx": 6
+        },
+        {
+          "type": "subTitle",
+          "idx": 7
+        },
+        {
+          "type": "subTitle",
+          "idx": 8
+        },
+        {
+          "type": "body",
+          "idx": 9
+        },
+        {
+          "type": "subTitle",
+          "idx": 13
+        },
+        {
+          "type": "subTitle",
+          "idx": 14
+        },
+        {
+          "type": "body",
+          "idx": 15
+        },
+        {
+          "type": "subTitle",
+          "idx": 16
+        },
+        {
+          "type": "subTitle",
+          "idx": 17
+        },
+        {
+          "type": "subTitle",
+          "idx": 18
+        },
+        {
+          "type": "subTitle",
+          "idx": 19
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout107\" with content: title, body, subTitle, subTitle, body, subTitle, subTitle, subTitle, subTitle, body, subTitle, subTitle, body, subTitle, subTitle, subTitle, subTitle"
+    },
+    {
+      "name": "slideLayout108",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "subTitle",
+          "idx": 1
+        },
+        {
+          "type": "subTitle",
+          "idx": 2
+        },
+        {
+          "type": "subTitle",
+          "idx": 3
+        },
+        {
+          "type": "subTitle",
+          "idx": 4
+        },
+        {
+          "type": "subTitle",
+          "idx": 5
+        },
+        {
+          "type": "subTitle",
+          "idx": 6
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout108\" with content: title, subTitle, subTitle, subTitle, subTitle, subTitle, subTitle"
+    },
+    {
+      "name": "slideLayout111",
+      "placeholders": [
+        {
+          "type": "subTitle",
+          "idx": 1
+        },
+        {
+          "type": "body",
+          "idx": 2
+        },
+        {
+          "type": "subTitle",
+          "idx": 3
+        },
+        {
+          "type": "subTitle",
+          "idx": 4
+        },
+        {
+          "type": "body",
+          "idx": 5
+        },
+        {
+          "type": "subTitle",
+          "idx": 6
+        },
+        {
+          "type": "body",
+          "idx": 7
+        },
+        {
+          "type": "body",
+          "idx": 8
+        },
+        {
+          "type": "subTitle",
+          "idx": 9
+        },
+        {
+          "type": "body",
+          "idx": 13
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout111\" with content: subTitle, body, subTitle, subTitle, body, subTitle, body, body, subTitle, body"
+    },
+    {
+      "name": "slideLayout156",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "pic",
+          "idx": 2
+        },
+        {
+          "type": "body",
+          "idx": 1
+        },
+        {
+          "type": "body",
+          "idx": 3
+        },
+        {
+          "type": "body",
+          "idx": 4
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout156\" with content: title, pic, body, body, body"
+    },
+    {
+      "name": "slideLayout171",
+      "placeholders": [
+        {
+          "type": "subTitle",
+          "idx": 1
+        },
+        {
+          "type": "body",
+          "idx": 2
+        },
+        {
+          "type": "subTitle",
+          "idx": 3
+        },
+        {
+          "type": "body",
+          "idx": 4
+        },
+        {
+          "type": "subTitle",
+          "idx": 5
+        },
+        {
+          "type": "body",
+          "idx": 6
+        },
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "subTitle",
+          "idx": 7
+        },
+        {
+          "type": "body",
+          "idx": 8
+        },
+        {
+          "type": "body",
+          "idx": 9
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout171\" with content: subTitle, body, subTitle, body, subTitle, body, title, subTitle, body, body"
+    },
+    {
+      "name": "slideLayout219",
+      "placeholders": [
+        {
+          "type": "subTitle",
+          "idx": 1
+        },
+        {
+          "type": "body",
+          "idx": 2
+        },
+        {
+          "type": "subTitle",
+          "idx": 3
+        },
+        {
+          "type": "body",
+          "idx": 4
+        },
+        {
+          "type": "subTitle",
+          "idx": 5
+        },
+        {
+          "type": "body",
+          "idx": 6
+        },
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "subTitle",
+          "idx": 7
+        },
+        {
+          "type": "body",
+          "idx": 8
+        },
+        {
+          "type": "body",
+          "idx": 9
+        },
+        {
+          "type": "body",
+          "idx": 13
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout219\" with content: subTitle, body, subTitle, body, subTitle, body, title, subTitle, body, body, body"
+    },
+    {
+      "name": "slideLayout251",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "body",
+          "idx": 1
+        },
+        {
+          "type": "body",
+          "idx": 2
+        },
+        {
+          "type": "body",
+          "idx": 3
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout251\" with content: title, body, body, body"
+    },
+    {
+      "name": "slideLayout252",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "subTitle",
+          "idx": 1
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout252\" with content: title, subTitle"
+    },
+    {
+      "name": "slideLayout265",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "title",
+          "idx": 2
+        },
+        {
+          "type": "title",
+          "idx": 3
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout265\" with content: title, title, title"
+    },
+    {
+      "name": "slideLayout266",
+      "placeholders": [
+        {
+          "type": "body",
+          "idx": 1
+        },
+        {
+          "type": "subTitle",
+          "idx": 2
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout266\" with content: body, subTitle"
+    },
+    {
+      "name": "slideLayout280",
+      "placeholders": [
+        {
+          "type": "subTitle",
+          "idx": 1
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout280\" with content: subTitle"
+    },
+    {
+      "name": "slideLayout292",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "title",
+          "idx": 2
+        },
+        {
+          "type": "subTitle",
+          "idx": 1
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout292\" with content: title, title, subTitle"
+    },
+    {
+      "name": "slideLayout297",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "subTitle",
+          "idx": 1
+        },
+        {
+          "type": "title",
+          "idx": 2
+        },
+        {
+          "type": "body",
+          "idx": 3
+        },
+        {
+          "type": "title",
+          "idx": 4
+        },
+        {
+          "type": "body",
+          "idx": 5
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout297\" with content: title, subTitle, title, body, title, body"
+    },
+    {
+      "name": "slideLayout382",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "subTitle",
+          "idx": 1
+        },
+        {
+          "type": "subTitle",
+          "idx": 2
+        },
+        {
+          "type": "body",
+          "idx": 3
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout382\" with content: title, subTitle, subTitle, body"
+    },
+    {
+      "name": "slideLayout389",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "subTitle",
+          "idx": 1
+        },
+        {
+          "type": "subTitle",
+          "idx": 2
+        },
+        {
+          "type": "subTitle",
+          "idx": 3
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout389\" with content: title, subTitle, subTitle, subTitle"
+    },
+    {
+      "name": "slideLayout396",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "subTitle",
+          "idx": 1
+        },
+        {
+          "type": "title",
+          "idx": 2
+        },
+        {
+          "type": "body",
+          "idx": 3
+        },
+        {
+          "type": "title",
+          "idx": 4
+        },
+        {
+          "type": "body",
+          "idx": 5
+        },
+        {
+          "type": "title",
+          "idx": 6
+        },
+        {
+          "type": "body",
+          "idx": 7
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout396\" with content: title, subTitle, title, body, title, body, title, body"
+    },
+    {
+      "name": "slideLayout403",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "subTitle",
+          "idx": 1
+        },
+        {
+          "type": "body",
+          "idx": 2
+        },
+        {
+          "type": "subTitle",
+          "idx": 3
+        },
+        {
+          "type": "body",
+          "idx": 4
+        },
+        {
+          "type": "subTitle",
+          "idx": 5
+        },
+        {
+          "type": "body",
+          "idx": 6
+        },
+        {
+          "type": "subTitle",
+          "idx": 7
+        },
+        {
+          "type": "body",
+          "idx": 8
+        },
+        {
+          "type": "subTitle",
+          "idx": 9
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout403\" with content: title, subTitle, body, subTitle, body, subTitle, body, subTitle, body, subTitle"
+    },
+    {
+      "name": "slideLayout405",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "body",
+          "idx": 1
+        },
+        {
+          "type": "subTitle",
+          "idx": 2
+        },
+        {
+          "type": "subTitle",
+          "idx": 3
+        },
+        {
+          "type": "body",
+          "idx": 4
+        },
+        {
+          "type": "subTitle",
+          "idx": 5
+        },
+        {
+          "type": "subTitle",
+          "idx": 6
+        },
+        {
+          "type": "body",
+          "idx": 7
+        },
+        {
+          "type": "subTitle",
+          "idx": 8
+        },
+        {
+          "type": "subTitle",
+          "idx": 9
+        },
+        {
+          "type": "body",
+          "idx": 13
+        },
+        {
+          "type": "subTitle",
+          "idx": 14
+        },
+        {
+          "type": "subTitle",
+          "idx": 15
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout405\" with content: title, body, subTitle, subTitle, body, subTitle, subTitle, body, subTitle, subTitle, body, subTitle, subTitle"
+    },
+    {
+      "name": "slideLayout406",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "body",
+          "idx": 1
+        },
+        {
+          "type": "subTitle",
+          "idx": 2
+        },
+        {
+          "type": "subTitle",
+          "idx": 3
+        },
+        {
+          "type": "body",
+          "idx": 4
+        },
+        {
+          "type": "subTitle",
+          "idx": 5
+        },
+        {
+          "type": "subTitle",
+          "idx": 6
+        },
+        {
+          "type": "body",
+          "idx": 7
+        },
+        {
+          "type": "subTitle",
+          "idx": 8
+        },
+        {
+          "type": "subTitle",
+          "idx": 9
+        },
+        {
+          "type": "body",
+          "idx": 13
+        },
+        {
+          "type": "subTitle",
+          "idx": 14
+        },
+        {
+          "type": "subTitle",
+          "idx": 15
+        },
+        {
+          "type": "subTitle",
+          "idx": 16
+        },
+        {
+          "type": "subTitle",
+          "idx": 17
+        },
+        {
+          "type": "subTitle",
+          "idx": 18
+        },
+        {
+          "type": "subTitle",
+          "idx": 19
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout406\" with content: title, body, subTitle, subTitle, body, subTitle, subTitle, body, subTitle, subTitle, body, subTitle, subTitle, subTitle, subTitle, subTitle, subTitle"
+    },
+    {
+      "name": "slideLayout407",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "body",
+          "idx": 1
+        },
+        {
+          "type": "subTitle",
+          "idx": 2
+        },
+        {
+          "type": "subTitle",
+          "idx": 3
+        },
+        {
+          "type": "body",
+          "idx": 4
+        },
+        {
+          "type": "subTitle",
+          "idx": 5
+        },
+        {
+          "type": "subTitle",
+          "idx": 6
+        },
+        {
+          "type": "body",
+          "idx": 7
+        },
+        {
+          "type": "subTitle",
+          "idx": 8
+        },
+        {
+          "type": "subTitle",
+          "idx": 9
+        },
+        {
+          "type": "body",
+          "idx": 13
+        },
+        {
+          "type": "subTitle",
+          "idx": 14
+        },
+        {
+          "type": "subTitle",
+          "idx": 15
+        },
+        {
+          "type": "body",
+          "idx": 16
+        },
+        {
+          "type": "subTitle",
+          "idx": 17
+        },
+        {
+          "type": "subTitle",
+          "idx": 18
+        },
+        {
+          "type": "body",
+          "idx": 19
+        },
+        {
+          "type": "subTitle",
+          "idx": 20
+        },
+        {
+          "type": "subTitle",
+          "idx": 21
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout407\" with content: title, body, subTitle, subTitle, body, subTitle, subTitle, body, subTitle, subTitle, body, subTitle, subTitle, body, subTitle, subTitle, body, subTitle, subTitle"
+    },
+    {
+      "name": "slideLayout409",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "body",
+          "idx": 1
+        },
+        {
+          "type": "subTitle",
+          "idx": 2
+        },
+        {
+          "type": "subTitle",
+          "idx": 3
+        },
+        {
+          "type": "body",
+          "idx": 4
+        },
+        {
+          "type": "body",
+          "idx": 5
+        },
+        {
+          "type": "body",
+          "idx": 6
+        },
+        {
+          "type": "subTitle",
+          "idx": 7
+        },
+        {
+          "type": "subTitle",
+          "idx": 8
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout409\" with content: title, body, subTitle, subTitle, body, body, body, subTitle, subTitle"
+    },
+    {
+      "name": "slideLayout83",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "subTitle",
+          "idx": 1
+        },
+        {
+          "type": "subTitle",
+          "idx": 2
+        },
+        {
+          "type": "subTitle",
+          "idx": 3
+        },
+        {
+          "type": "subTitle",
+          "idx": 4
+        },
+        {
+          "type": "subTitle",
+          "idx": 5
+        },
+        {
+          "type": "subTitle",
+          "idx": 6
+        },
+        {
+          "type": "subTitle",
+          "idx": 7
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout83\" with content: title, subTitle, subTitle, subTitle, subTitle, subTitle, subTitle, subTitle"
+    },
+    {
+      "name": "slideLayout564",
+      "placeholders": [
+        {
+          "type": "subTitle",
+          "idx": 1
+        },
+        {
+          "type": "body",
+          "idx": 2
+        },
+        {
+          "type": "subTitle",
+          "idx": 3
+        },
+        {
+          "type": "body",
+          "idx": 4
+        },
+        {
+          "type": "subTitle",
+          "idx": 5
+        },
+        {
+          "type": "body",
+          "idx": 6
+        },
+        {
+          "type": "subTitle",
+          "idx": 7
+        },
+        {
+          "type": "body",
+          "idx": 8
+        },
+        {
+          "type": "subTitle",
+          "idx": 9
+        },
+        {
+          "type": "body",
+          "idx": 13
+        },
+        {
+          "type": "subTitle",
+          "idx": 14
+        },
+        {
+          "type": "body",
+          "idx": 15
+        },
+        {
+          "type": "title",
+          "idx": 0
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout564\" with content: subTitle, body, subTitle, body, subTitle, body, subTitle, body, subTitle, body, subTitle, body, title"
+    },
+    {
+      "name": "slideLayout1017",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "title",
+          "idx": 2
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout1017\" with content: title, title"
+    },
+    {
+      "name": "slideLayout1033",
+      "placeholders": [
+        {
+          "type": "title",
+          "idx": 0
+        },
+        {
+          "type": "body",
+          "idx": 1
+        },
+        {
+          "type": "body",
+          "idx": 2
+        },
+        {
+          "type": "title",
+          "idx": 3
+        },
+        {
+          "type": "title",
+          "idx": 4
+        },
+        {
+          "type": "subTitle",
+          "idx": 5
+        },
+        {
+          "type": "subTitle",
+          "idx": 6
+        },
+        {
+          "type": "subTitle",
+          "idx": 7
+        },
+        {
+          "type": "subTitle",
+          "idx": 8
+        }
+      ],
+      "visualDescription": "Layout \"slideLayout1033\" with content: title, body, body, title, title, subTitle, subTitle, subTitle, subTitle"
+    }
+  ]
+}

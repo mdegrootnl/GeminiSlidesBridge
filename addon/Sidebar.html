@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Gemini Bridge - AI Presentation Assistant</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+          tailwind.config = {
+            darkMode: "class",
+            theme: {
+              extend: {
+                colors: {
+                  "inverse-primary": "#b2c5ff",
+                  "on-secondary": "#ffffff",
+                  "on-primary-fixed-variant": "#0040a1",
+                  "surface": "#f6faff",
+                  "surface-container-highest": "#dfe3e8",
+                  "primary-fixed-dim": "#b2c5ff",
+                  "surface-container-low": "#f0f4f9",
+                  "on-tertiary-container": "#cbdbf4",
+                  "on-surface-variant": "#424654",
+                  "surface-container": "#eaeef3",
+                  "on-error": "#ffffff",
+                  "outline-variant": "#c3c6d6",
+                  "on-primary": "#ffffff",
+                  "error-container": "#ffdad6",
+                  "on-tertiary": "#ffffff",
+                  "on-secondary-container": "#636262",
+                  "primary-fixed": "#dae2ff",
+                  "on-primary-container": "#ced9ff",
+                  "inverse-on-surface": "#edf1f6",
+                  "tertiary-container": "#516076",
+                  "secondary": "#5f5e5e",
+                  "on-background": "#171c20",
+                  "surface-container-lowest": "#ffffff",
+                  "on-error-container": "#93000a",
+                  "on-secondary-fixed-variant": "#474746",
+                  "surface-container-high": "#e4e9ed",
+                  "tertiary-fixed": "#d4e4fe",
+                  "background": "#f6faff",
+                  "secondary-fixed": "#e5e2e1",
+                  "error": "#ba1a1a",
+                  "outline": "#737785",
+                  "surface-bright": "#f6faff",
+                  "tertiary": "#39485d",
+                  "inverse-surface": "#2c3135",
+                  "on-primary-fixed": "#001847",
+                  "on-tertiary-fixed-variant": "#38485d",
+                  "on-surface": "#171c20",
+                  "primary-container": "#0b57d0",
+                  "surface-tint": "#0856cf",
+                  "on-tertiary-fixed": "#0c1c2f",
+                  "on-secondary-fixed": "#1b1b1c",
+                  "secondary-fixed-dim": "#c8c6c5",
+                  "tertiary-fixed-dim": "#b8c8e1",
+                  "secondary-container": "#e2dfde",
+                  "primary": "#0041a2",
+                  "surface-variant": "#dfe3e8",
+                  "surface-dim": "#d6dadf"
+                },
+                fontFamily: {
+                  "headline": ["Plus Jakarta Sans"],
+                  "body": ["Inter"],
+                  "label": ["Inter"]
+                },
+                borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+              },
+            },
+          }
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .gemini-sparkle {
+        background: linear-gradient(135deg, #0041a2 0%, #0b57d0 100%);
+      }
+      .aura-bg {
+        background: radial-gradient(circle at top right, #dae2ff 0%, #f6faff 50%, #f0f4f9 100%);
+      }
+      /* Custom scrollbar for better look in Sidebar */
+      ::-webkit-scrollbar {
+        width: 6px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #f1f1f1;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #c1c1c1;
+        border-radius: 10px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #a1a1a1;
+      }
+    </style>
+</head>
+<body class="aura-bg font-body text-on-surface flex flex-col h-screen">
+    <!-- TopAppBar -->
+    <div class="flex justify-between items-center w-full px-6 h-16 bg-[#f6faff] border-b border-outline-variant/5 shrink-0">
+        <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-[#0b57d0]" data-icon="auto_awesome" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+            <span class="text-xl font-bold text-[#171c20] font-headline">Gemini Bridge</span>
+        </div>
+        <button class="material-symbols-outlined text-[#444746] hover:bg-[#0b57d0]/5 p-2 rounded-full transition-colors" data-icon="settings">settings</button>
+    </div>
+
+    <div class="flex-1 overflow-y-auto px-6 py-8 flex flex-col gap-8">
+        <!-- Welcome Section -->
+        <div>
+            <h2 class="font-headline text-2xl font-bold text-on-surface mb-2 tracking-tight">The Intelligent Canvas</h2>
+            <p class="text-sm text-on-surface-variant leading-relaxed">Transform your ideas into stunning presentations instantly with Gemini.</p>
+        </div>
+
+        <!-- Main Prompt Input -->
+        <div class="flex flex-col gap-2">
+            <label class="font-body text-sm font-semibold text-on-surface flex items-center gap-2">
+                Create
+            </label>
+            <div class="relative group">
+                <textarea id="prompt" class="w-full h-44 p-4 bg-surface-container-lowest border-none rounded-2xl text-sm focus:ring-2 focus:ring-primary-container/20 placeholder:text-outline transition-all resize-none shadow-sm" placeholder="What would you like to create? (e.g., A 10-slide pitch deck for a green energy startup)"></textarea>
+                <div class="absolute bottom-3 right-3 flex items-center gap-2 text-[11px] text-outline">
+                    <span class="material-symbols-outlined text-[14px]" data-icon="info">info</span>
+                    Detailed prompts work best
+                </div>
+            </div>
+        </div>
+
+        <!-- Generation Options -->
+        <div class="flex flex-col gap-6">
+            <!-- Slides Count -->
+            <div class="flex flex-col gap-2">
+                <label class="text-sm font-semibold text-on-surface">Number of Slides</label>
+                <div class="relative">
+                    <select id="slideCount" class="w-full bg-surface-container-lowest border-none rounded-xl p-3 text-sm shadow-sm appearance-none focus:ring-2 focus:ring-primary-container/20">
+                        <option value="5">5 Slides (Quick Brief)</option>
+                        <option value="10" selected="">10 Slides (Standard Deck)</option>
+                        <option value="15">15 Slides (Deep Dive)</option>
+                        <option value="20">20+ Slides (Full Strategy)</option>
+                    </select>
+                    <span class="material-symbols-outlined absolute right-3 top-3 text-on-surface-variant pointer-events-none" data-icon="unfold_more">unfold_more</span>
+                </div>
+            </div>
+
+            <!-- Tone Segmented Control -->
+            <div class="flex flex-col gap-2">
+                <label class="text-sm font-semibold text-on-surface">Tone</label>
+                <div class="flex bg-surface-container border border-outline-variant/10 rounded-xl p-1">
+                    <button onclick="setTone('Professional', this)" class="tone-btn flex-1 py-2 text-xs font-semibold bg-white shadow-sm rounded-lg text-primary">Professional</button>
+                    <button onclick="setTone('Creative', this)" class="tone-btn flex-1 py-2 text-xs font-semibold text-on-secondary-container hover:bg-white/50 transition-colors">Creative</button>
+                    <button onclick="setTone('Concise', this)" class="tone-btn flex-1 py-2 text-xs font-semibold text-on-secondary-container hover:bg-white/50 transition-colors">Concise</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Custom Instructions Section (Collapsible) -->
+        <div class="border-t border-outline-variant/10 pt-6">
+            <button class="flex items-center justify-between w-full group" onclick="toggleInstructions()">
+                <span class="text-sm font-semibold text-on-surface">Custom Instructions</span>
+                <span id="instructionsIcon" class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="expand_more">expand_more</span>
+            </button>
+            <div id="instructionsPanel" class="hidden mt-4 p-4 bg-surface-container-low rounded-xl text-xs text-on-surface-variant flex gap-3 items-start">
+                <span class="material-symbols-outlined text-primary/60 text-[20px]" data-icon="verified_user" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+                <p>Brand guidelines and persistent formatting rules are currently <strong>inactive</strong>. Click to configure.</p>
+            </div>
+        </div>
+
+        <!-- Layout Auditor (Debug) -->
+        <div class="border-t border-outline-variant/10 pt-6">
+            <button class="flex items-center justify-between w-full group" onclick="auditLayouts()">
+                <span class="text-sm font-semibold text-on-surface">Theme Health Check</span>
+                <span id="auditIcon" class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="troubleshoot">troubleshoot</span>
+            </button>
+            <div id="auditPanel" class="hidden mt-4 p-4 bg-surface-container-low rounded-xl text-[10px] text-on-surface-variant">
+                <p class="mb-2 font-bold">Detected Corporate Layouts:</p>
+                <ul id="layoutList" class="list-disc pl-4 max-h-32 overflow-y-auto">
+                    <li>Click to refresh...</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Theme Initialization (Global Support) -->
+        <div class="border-t border-outline-variant/10 pt-6">
+            <button class="flex items-center justify-between w-full group" onclick="toggleSetup()">
+                <span class="text-sm font-semibold text-on-surface">Setup Corporate Theme</span>
+                <span id="setupIcon" class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="cloud_download">cloud_download</span>
+            </button>
+            <div id="setupPanel" class="hidden mt-4 flex flex-col gap-3">
+                <input type="text" id="templateId" class="w-full p-3 bg-surface-container-lowest border-none rounded-xl text-[10px] focus:ring-1 focus:ring-primary placeholder:text-outline" placeholder="Enter Source Presentation ID">
+                <button onclick="onInitTheme()" class="w-full bg-primary/10 text-primary py-2 rounded-xl text-[10px] font-bold hover:bg-primary/20 transition-all">Initialize in current deck</button>
+                <p class="text-[9px] text-outline text-center">Copies masters from your corporate template into this file.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Action -->
+    <div class="p-6 bg-surface-container-low flex flex-col gap-4 border-t border-outline-variant/5 shrink-0">
+        <button id="generateBtn" onclick="onGenerateClick()" class="w-full gemini-sparkle text-white py-4 rounded-2xl font-headline font-bold text-md flex items-center justify-center gap-2 hover:opacity-95 active:scale-[0.98] transition-all shadow-lg">
+            <span class="material-symbols-outlined" data-icon="magic_button" style="font-variation-settings: 'FILL' 1;">magic_button</span>
+            Generate Presentation
+        </button>
+        
+        <button id="remixBtn" onclick="onRemixClick()" class="w-full border-2 border-primary text-primary py-3 rounded-2xl font-headline font-bold text-sm flex items-center justify-center gap-2 hover:bg-primary/5 active:scale-[0.98] transition-all">
+            <span class="material-symbols-outlined" data-icon="auto_fix_high">auto_fix_high</span>
+            Remix Current Slide
+        </button>
+
+        <div class="flex items-center justify-center gap-2">
+            <span id="statusIndicator" class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+            <span id="statusText" class="text-[11px] font-medium text-[#444746] tracking-wide">Connected to gemini.google.com</span>
+        </div>
+    </div>
+
+    <script>
+        console.log("Sidebar: Script active. google.script.run is " + (typeof google !== 'undefined' && google.script && google.script.run ? "READY" : "MISSING"));
+
+        window.onerror = function(msg, url, line) {
+            alert("Sidebar JS Error: " + msg + "\nLine: " + line);
+        };
+
+        let selectedTone = 'Professional';
+
+        function setTone(tone, btn) {
+            selectedTone = tone;
+            document.querySelectorAll('.tone-btn').forEach(b => {
+                b.classList.remove('bg-white', 'shadow-sm', 'text-primary');
+                b.classList.add('text-on-secondary-container', 'hover:bg-white/50');
+            });
+            btn.classList.add('bg-white', 'shadow-sm', 'text-primary');
+            btn.classList.remove('text-on-secondary-container', 'hover:bg-white/50');
+        }
+
+        function toggleInstructions() {
+            const panel = document.getElementById('instructionsPanel');
+            const icon = document.getElementById('instructionsIcon');
+            panel.classList.toggle('hidden');
+            icon.innerText = panel.classList.contains('hidden') ? 'expand_more' : 'expand_less';
+        }
+
+        function onRemixClick() {
+            const remixBtn = document.getElementById('remixBtn');
+            remixBtn.disabled = true;
+            remixBtn.innerText = "Reading Slide...";
+
+            google.script.run
+                .withSuccessHandler((slideContent) => {
+                    if (!slideContent || slideContent.trim() === "") {
+                        alert("No text found on this slide to remix!");
+                        remixBtn.disabled = false;
+                        remixBtn.innerText = "Remix Current Slide";
+                        return;
+                    }
+
+                    remixBtn.innerText = "Visualizing...";
+                    
+                    const payload = {
+                        action: "REMIX_SLIDE",
+                        payload: {
+                            slideText: slideContent
+                        }
+                    };
+
+                    console.log("Sending REMIX message to top window:", payload);
+                    window.top.postMessage(payload, "*");
+                })
+                .withFailureHandler((err) => {
+                    alert("Error reading slide: " + err);
+                    remixBtn.disabled = false;
+                    remixBtn.innerText = "Remix Current Slide";
+                })
+                .getCurrentSlideContent();
+        }
+
+        function onGenerateClick() {
+            const prompt = document.getElementById('prompt').value;
+            const slideCount = document.getElementById('slideCount').value;
+            const generateBtn = document.getElementById('generateBtn');
+
+            if (!prompt || prompt.trim() === "") {
+                alert("Please enter a prompt!");
+                return;
+            }
+
+            generateBtn.disabled = true;
+            generateBtn.innerHTML = `
+                <span class="material-symbols-outlined animate-spin" data-icon="sync">sync</span>
+                Contacting Gemini...
+            `;
+
+            const payload = {
+                action: "GENERATE_SLIDES",
+                payload: {
+                    prompt: prompt,
+                    slideCount: slideCount,
+                    tone: selectedTone
+                }
+            };
+
+            console.log("Sidebar: Sending GENERATE_SLIDES message:", payload);
+            window.top.postMessage(payload, "*");
+        }
+
+        // Listen for messages FROM the Extension (via Content Script -> top window -> Sidebar)
+        window.addEventListener('message', function(event) {
+            // Debug log to Sidebar console
+            console.log("Sidebar received raw event:", event.origin, event.data);
+            
+            if (event.data && event.data.type === "SLIDES_GENERATED") {
+                console.log("Sidebar: MATCHED SLIDES_GENERATED! Data:", event.data.data);
+                const data = event.data.data;
+                const generateBtn = document.getElementById('generateBtn');
+                
+                generateBtn.innerHTML = `
+                    <span class="material-symbols-outlined animate-bounce" data-icon="construction">construction</span>
+                    Building Slides...
+                `;
+                
+                google.script.run
+                    .withSuccessHandler(() => {
+                        generateBtn.disabled = false;
+                        generateBtn.innerHTML = `
+                            <span class="material-symbols-outlined" data-icon="magic_button" style="font-variation-settings: 'FILL' 1;">magic_button</span>
+                            Generate Presentation
+                        `;
+                        alert("Presentation built successfully!");
+                    })
+                    .withFailureHandler((err) => {
+                        generateBtn.disabled = false;
+                        generateBtn.innerHTML = `
+                            <span class="material-symbols-outlined" data-icon="magic_button" style="font-variation-settings: 'FILL' 1;">magic_button</span>
+                            Generate Presentation
+                        `;
+                        alert("Error building presentation: " + err);
+                    })
+                    .buildPresentation(data);
+            }
+
+            if (event.data && event.data.type === "SLIDE_REMIXED") {
+                console.log("Sidebar: MATCHED SLIDE_REMIXED! Data:", event.data.data);
+                const data = event.data.data;
+                const remixBtn = document.getElementById('remixBtn');
+                
+                remixBtn.innerText = "Drawing Diagram...";
+                
+                google.script.run
+                    .withSuccessHandler(() => {
+                        remixBtn.disabled = false;
+                        remixBtn.innerText = "Remix Current Slide";
+                        alert("Slide remixed successfully!");
+                    })
+                    .withFailureHandler((err) => {
+                        remixBtn.disabled = false;
+                        remixBtn.innerText = "Remix Current Slide";
+                        alert("Error drawing diagram: " + err);
+                    })
+                    .drawVisualDiagram(data);
+            }
+        });
+
+        function auditLayouts() {
+            const panel = document.getElementById('auditPanel');
+            const list = document.getElementById('layoutList');
+            panel.classList.toggle('hidden');
+            
+            if (!panel.classList.contains('hidden')) {
+                list.innerHTML = "<li>Scanning...</li>";
+                google.script.run
+                    .withSuccessHandler((layouts) => {
+                        if (!layouts || layouts.length === 0) {
+                            list.innerHTML = "<li>No layouts detected. Is this a blank deck?</li>";
+                        } else {
+                            list.innerHTML = layouts.map(l => `<li>${l}</li>`).join('');
+                        }
+                    })
+                    .getAvailableLayouts();
+            }
+        }
+
+        function toggleSetup() {
+            const panel = document.getElementById('setupPanel');
+            const icon = document.getElementById('setupIcon');
+            panel.classList.toggle('hidden');
+            icon.innerText = panel.classList.contains('hidden') ? 'cloud_download' : 'expand_less';
+        }
+
+        function onInitTheme() {
+            const sourceId = document.getElementById('templateId').value;
+            if (!sourceId) {
+                alert("Please enter a valid presentation ID!");
+                return;
+            }
+            
+            google.script.run
+                .withSuccessHandler((msg) => alert(msg))
+                .withFailureHandler((err) => alert("Error: " + err))
+                .initializeTheme(sourceId);
+        }
+    </script>
+</body>
+</html>

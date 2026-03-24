@@ -1,0 +1,12 @@
+{
+  "name": "gemini-slides-bridge-scripts",
+  "version": "1.0.0",
+  "dependencies": {
+    "fast-xml-parser": "^4.3.5",
+    "jszip": "^3.10.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.12.0",
+    "tsx": "^4.21.0"
+  }
+}

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gemini Bridge - Edit &amp; Remix Sidebar</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "inverse-primary": "#b2c5ff",
+              "on-secondary": "#ffffff",
+              "on-primary-fixed-variant": "#0040a1",
+              "surface": "#f6faff",
+              "surface-container-highest": "#dfe3e8",
+              "primary-fixed-dim": "#b2c5ff",
+              "surface-container-low": "#f0f4f9",
+              "on-tertiary-container": "#cbdbf4",
+              "on-surface-variant": "#424654",
+              "surface-container": "#eaeef3",
+              "on-error": "#ffffff",
+              "outline-variant": "#c3c6d6",
+              "on-primary": "#ffffff",
+              "error-container": "#ffdad6",
+              "on-tertiary": "#ffffff",
+              "on-secondary-container": "#636262",
+              "primary-fixed": "#dae2ff",
+              "on-primary-container": "#ced9ff",
+              "inverse-on-surface": "#edf1f6",
+              "tertiary-container": "#516076",
+              "secondary": "#5f5e5e",
+              "on-background": "#171c20",
+              "surface-container-lowest": "#ffffff",
+              "on-error-container": "#93000a",
+              "on-secondary-fixed-variant": "#474746",
+              "surface-container-high": "#e4e9ed",
+              "tertiary-fixed": "#d4e4fe",
+              "background": "#f6faff",
+              "secondary-fixed": "#e5e2e1",
+              "error": "#ba1a1a",
+              "outline": "#737785",
+              "surface-bright": "#f6faff",
+              "tertiary": "#39485d",
+              "inverse-surface": "#2c3135",
+              "on-primary-fixed": "#001847",
+              "on-tertiary-fixed-variant": "#38485d",
+              "on-surface": "#171c20",
+              "primary-container": "#0b57d0",
+              "surface-tint": "#0856cf",
+              "on-tertiary-fixed": "#0c1c2f",
+              "on-secondary-fixed": "#1b1b1c",
+              "secondary-fixed-dim": "#c8c6c5",
+              "tertiary-fixed-dim": "#b8c8e1",
+              "secondary-container": "#e2dfde",
+              "primary": "#0041a2",
+              "surface-variant": "#dfe3e8",
+              "surface-dim": "#d6dadf"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .active-nav-item .material-symbols-outlined {
+        font-variation-settings: 'FILL' 1;
+      }
+      .gemini-gradient {
+        background: linear-gradient(135deg, #0041a2 0%, #0b57d0 100%);
+      }
+      .custom-scrollbar::-webkit-scrollbar {
+        width: 4px;
+      }
+      .custom-scrollbar::-webkit-scrollbar-track {
+        background: transparent;
+      }
+      .custom-scrollbar::-webkit-scrollbar-thumb {
+        background: #dfe3e8;
+        border-radius: 10px;
+      }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface overflow-hidden">
+<!-- Top Navigation Bar (Shared Component) -->
+<header class="flex justify-between items-center w-full px-4 h-14 bg-[#f6faff] dark:bg-slate-950 sticky top-0 z-50">
+<div class="flex items-center gap-3">
+<span class="text-lg font-bold text-[#171c20] dark:text-slate-100 font-headline">Gemini Bridge</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="p-2 rounded-full hover:bg-[#0b57d0]/5 transition-colors text-[#444746]">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+<div class="h-8 w-8 rounded-full overflow-hidden border border-outline-variant/20">
+<img class="w-full h-full object-cover" data-alt="User profile avatar close up portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvML-q_c4yUOla9P_S-v6zaxzn-DApL9Y62Qp0IVeYHfWLtuCjHKZv_p9AfHOvdOPeOYL8_3DVsocu107RzraWIbMxBtW7ht7f81ZReFNxduVv3_m3EzrSaxfT5I_ugxedgHMUmbo9QgRgD6RnNlYDyrlgT_szb1b0GudgzWEW4PP4qM5FFUqyb_MyvCiliRp87u8QiZMJxzyv6AQQZeiGSLKpgewRK3TeV6n7FfB7qDqDInw6XN3i72JzyXaery9q0WeH38owfYA"/>
+</div>
+</div>
+</header>
+<main class="flex h-[calc(100vh-3.5rem)] relative">
+<!-- Main Area (Empty for Sidebar Focus) -->
+<div class="flex-1 bg-surface-container-low"></div>
+<!-- Right Side Sidebar: Edit & Remix -->
+<aside class="fixed right-0 top-0 h-screen flex flex-col py-4 px-3 bg-[#f0f4f9] dark:bg-slate-900 w-80 border-l border-outline-variant/10 z-40">
+<!-- Sidebar Header -->
+<div class="px-3 mb-6 mt-14">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-primary-container text-xl" data-icon="magic_button" style="font-variation-settings: 'FILL' 1;">magic_button</span>
+<h2 class="text-xl font-bold font-headline text-on-surface">Edit &amp; Remix</h2>
+</div>
+<div class="flex items-center gap-2 text-label-sm font-medium text-on-surface-variant bg-surface-container-highest/40 py-1 px-2 rounded-full w-fit">
+<span class="material-symbols-outlined text-xs" data-icon="layers">layers</span>
+                    Selected: Text Box (Slide 4)
+                </div>
+</div>
+<!-- Tab Navigation -->
+<nav class="flex flex-col gap-1 px-1 mb-8">
+<button class="flex items-center gap-3 px-3 py-2.5 text-[#444746] hover:bg-[#dfe3e7] transition-all rounded-lg text-[11px] font-medium font-label">
+<span class="material-symbols-outlined" data-icon="magic_button">magic_button</span>
+                    Create
+                </button>
+<button class="flex items-center gap-3 px-3 py-2.5 bg-white text-[#0b57d0] shadow-sm rounded-lg text-[11px] font-medium font-label active-nav-item">
+<span class="material-symbols-outlined" data-icon="edit_note" style="font-variation-settings: 'FILL' 1;">edit_note</span>
+                    Edit
+                </button>
+<button class="flex items-center gap-3 px-3 py-2.5 text-[#444746] hover:bg-[#dfe3e7] transition-all rounded-lg text-[11px] font-medium font-label">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+                    History
+                </button>
+<button class="flex items-center gap-3 px-3 py-2.5 text-[#444746] hover:bg-[#dfe3e7] transition-all rounded-lg text-[11px] font-medium font-label">
+<span class="material-symbols-outlined" data-icon="category">category</span>
+                    Assets
+                </button>
+</nav>
+<div class="flex-1 flex flex-col gap-6 overflow-y-auto px-1 pb-24 custom-scrollbar">
+<!-- AI Instruction Section -->
+<section class="bg-surface-container-lowest rounded-xl p-4 shadow-sm">
+<label class="block text-label-sm font-semibold text-on-surface mb-2 font-label">AI Instruction</label>
+<div class="relative">
+<textarea class="w-full bg-surface-container-low border-none rounded-lg p-3 text-sm focus:ring-2 focus:ring-primary/20 resize-none min-h-[100px] placeholder:text-outline/60" placeholder="How should I change this? (e.g., Make it more persuasive)"></textarea>
+<button class="absolute bottom-2 right-2 p-2 gemini-gradient text-white rounded-lg shadow-md hover:scale-95 transition-all">
+<span class="material-symbols-outlined text-sm" data-icon="send">send</span>
+</button>
+</div>
+</section>
+<!-- Quick Refine Section -->
+<section>
+<h3 class="text-label-sm font-bold text-on-surface-variant mb-3 px-2 uppercase tracking-wider">Quick Refine</h3>
+<div class="grid grid-cols-2 gap-2">
+<button class="flex flex-col items-center justify-center gap-2 p-3 bg-surface-container-highest/50 hover:bg-surface-container-highest transition-colors rounded-lg text-xs font-medium text-on-surface">
+<span class="material-symbols-outlined text-primary-container" data-icon="short_text">short_text</span>
+                            Summarize
+                        </button>
+<button class="flex flex-col items-center justify-center gap-2 p-3 bg-surface-container-highest/50 hover:bg-surface-container-highest transition-colors rounded-lg text-xs font-medium text-on-surface">
+<span class="material-symbols-outlined text-primary-container" data-icon="read_more">read_more</span>
+                            Expand
+                        </button>
+<button class="flex flex-col items-center justify-center gap-2 p-3 bg-surface-container-highest/50 hover:bg-surface-container-highest transition-colors rounded-lg text-xs font-medium text-on-surface col-span-2 flex-row">
+<span class="material-symbols-outlined text-primary-container" data-icon="gavel">gavel</span>
+                            Formalize Voice
+                        </button>
+</div>
+</section>
+<!-- Layout Remix Section -->
+<section>
+<h3 class="text-label-sm font-bold text-on-surface-variant mb-3 px-2 uppercase tracking-wider">Layout Remix</h3>
+<div class="space-y-3">
+<!-- Preview Card -->
+<div class="group cursor-pointer">
+<div class="aspect-video bg-surface-container-highest rounded-lg overflow-hidden border-2 border-transparent group-hover:border-primary-container/30 transition-all flex items-center justify-center relative">
+<div class="w-full h-full p-2 grid grid-cols-2 gap-2 bg-white">
+<div class="bg-surface-container-low rounded-sm"></div>
+<div class="flex flex-col gap-1 justify-center">
+<div class="h-1.5 bg-primary-container/20 rounded-full w-3/4"></div>
+<div class="h-1 bg-outline-variant/40 rounded-full"></div>
+<div class="h-1 bg-outline-variant/40 rounded-full"></div>
+<div class="h-1 bg-outline-variant/40 rounded-full w-1/2"></div>
+</div>
+</div>
+<div class="absolute inset-0 bg-primary-container/0 group-hover:bg-primary-container/5 flex items-center justify-center transition-all opacity-0 group-hover:opacity-100">
+<span class="bg-white text-primary-container text-[10px] font-bold px-2 py-1 rounded shadow-sm">Apply Preview</span>
+</div>
+</div>
+<span class="block mt-1 text-[10px] font-medium text-on-surface-variant px-1">Modern Sidebar Focus</span>
+</div>
+</div>
+</section>
+</div>
+<!-- Footer Action -->
+<div class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-[#f0f4f9] to-transparent">
+<button class="w-full py-3 gemini-gradient text-white rounded-lg font-bold text-sm shadow-lg hover:shadow-primary/20 transition-all active:scale-[0.98] flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="auto_awesome" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+                    Apply All Changes
+                </button>
+</div>
+</aside>
+<!-- Floating Help Button -->
+<button class="fixed bottom-6 right-[340px] w-10 h-10 bg-white shadow-xl rounded-full flex items-center justify-center text-primary border border-outline-variant/10 hover:bg-surface-container transition-all">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+</button>
+</main>
+</body></html>

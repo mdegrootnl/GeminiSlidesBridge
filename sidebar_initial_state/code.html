@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gemini Bridge - AI Presentation Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "inverse-primary": "#b2c5ff",
+              "on-secondary": "#ffffff",
+              "on-primary-fixed-variant": "#0040a1",
+              "surface": "#f6faff",
+              "surface-container-highest": "#dfe3e8",
+              "primary-fixed-dim": "#b2c5ff",
+              "surface-container-low": "#f0f4f9",
+              "on-tertiary-container": "#cbdbf4",
+              "on-surface-variant": "#424654",
+              "surface-container": "#eaeef3",
+              "on-error": "#ffffff",
+              "outline-variant": "#c3c6d6",
+              "on-primary": "#ffffff",
+              "error-container": "#ffdad6",
+              "on-tertiary": "#ffffff",
+              "on-secondary-container": "#636262",
+              "primary-fixed": "#dae2ff",
+              "on-primary-container": "#ced9ff",
+              "inverse-on-surface": "#edf1f6",
+              "tertiary-container": "#516076",
+              "secondary": "#5f5e5e",
+              "on-background": "#171c20",
+              "surface-container-lowest": "#ffffff",
+              "on-error-container": "#93000a",
+              "on-secondary-fixed-variant": "#474746",
+              "surface-container-high": "#e4e9ed",
+              "tertiary-fixed": "#d4e4fe",
+              "background": "#f6faff",
+              "secondary-fixed": "#e5e2e1",
+              "error": "#ba1a1a",
+              "outline": "#737785",
+              "surface-bright": "#f6faff",
+              "tertiary": "#39485d",
+              "inverse-surface": "#2c3135",
+              "on-primary-fixed": "#001847",
+              "on-tertiary-fixed-variant": "#38485d",
+              "on-surface": "#171c20",
+              "primary-container": "#0b57d0",
+              "surface-tint": "#0856cf",
+              "on-tertiary-fixed": "#0c1c2f",
+              "on-secondary-fixed": "#1b1b1c",
+              "secondary-fixed-dim": "#c8c6c5",
+              "tertiary-fixed-dim": "#b8c8e1",
+              "secondary-container": "#e2dfde",
+              "primary": "#0041a2",
+              "surface-variant": "#dfe3e8",
+              "surface-dim": "#d6dadf"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .gemini-sparkle {
+        background: linear-gradient(135deg, #0041a2 0%, #0b57d0 100%);
+      }
+      .aura-bg {
+        background: radial-gradient(circle at top right, #dae2ff 0%, #f6faff 50%, #f0f4f9 100%);
+      }
+    </style>
+</head>
+<body class="aura-bg font-body text-on-surface overflow-hidden h-screen flex items-center justify-center">
+<!-- Gemini Bridge Centralized Component -->
+<div class="relative flex flex-row h-[90vh] max-h-[850px] w-full max-w-md bg-[#f0f4f9] shadow-2xl rounded-3xl overflow-hidden border border-outline-variant/10">
+<div class="flex flex-col flex-1">
+<!-- TopAppBar -->
+<div class="flex justify-between items-center w-full px-6 h-16 bg-[#f6faff] border-b border-outline-variant/5">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#0b57d0]" data-icon="auto_awesome" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="text-xl font-bold text-[#171c20] font-headline">Gemini Bridge</span>
+</div>
+<button class="material-symbols-outlined text-[#444746] hover:bg-[#0b57d0]/5 p-2 rounded-full transition-colors" data-icon="settings">settings</button>
+</div>
+<div class="flex-1 overflow-y-auto px-6 py-8 flex flex-col gap-8">
+<!-- Welcome Section -->
+<div>
+<h2 class="font-headline text-2xl font-bold text-on-surface mb-2 tracking-tight">The Intelligent Canvas</h2>
+<p class="text-body-md text-on-surface-variant leading-relaxed">Transform your ideas into stunning presentations instantly with Gemini.</p>
+</div>
+<!-- Main Prompt Input -->
+<div class="flex flex-col gap-2">
+<label class="font-body text-sm font-semibold text-on-surface flex items-center gap-2">
+                        Create
+                    </label>
+<div class="relative group">
+<textarea class="w-full h-44 p-4 bg-surface-container-lowest border-none rounded-2xl text-body-md focus:ring-2 focus:ring-primary-container/20 placeholder:text-outline transition-all resize-none shadow-sm" placeholder="What would you like to create? (e.g., A 10-slide pitch deck for a green energy startup)"></textarea>
+<div class="absolute bottom-3 right-3 flex items-center gap-2 text-[11px] text-outline">
+<span class="material-symbols-outlined text-[14px]" data-icon="info">info</span>
+                            Detailed prompts work best
+                        </div>
+</div>
+</div>
+<!-- Generation Options -->
+<div class="flex flex-col gap-6">
+<!-- Slides Count -->
+<div class="flex flex-col gap-2">
+<label class="text-sm font-semibold text-on-surface">Number of Slides</label>
+<div class="relative">
+<select class="w-full bg-surface-container-lowest border-none rounded-xl p-3 text-body-md shadow-sm appearance-none focus:ring-2 focus:ring-primary-container/20">
+<option>5 Slides (Quick Brief)</option>
+<option selected="">10 Slides (Standard Deck)</option>
+<option>15 Slides (Deep Dive)</option>
+<option>20+ Slides (Full Strategy)</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-3 text-on-surface-variant pointer-events-none" data-icon="unfold_more">unfold_more</span>
+</div>
+</div>
+<!-- Tone Segmented Control -->
+<div class="flex flex-col gap-2">
+<label class="text-sm font-semibold text-on-surface">Tone</label>
+<div class="flex bg-surface-container border border-outline-variant/10 rounded-xl p-1">
+<button class="flex-1 py-2 text-xs font-semibold bg-white shadow-sm rounded-lg text-primary">Professional</button>
+<button class="flex-1 py-2 text-xs font-semibold text-on-secondary-container hover:bg-white/50 transition-colors">Creative</button>
+<button class="flex-1 py-2 text-xs font-semibold text-on-secondary-container hover:bg-white/50 transition-colors">Concise</button>
+</div>
+</div>
+</div>
+<!-- Custom Instructions Section (Collapsible) -->
+<div class="border-t border-outline-variant/10 pt-6">
+<button class="flex items-center justify-between w-full group">
+<span class="text-sm font-semibold text-on-surface">Custom Instructions</span>
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="expand_more">expand_more</span>
+</button>
+<div class="mt-4 p-4 bg-surface-container-low rounded-xl text-xs text-on-surface-variant flex gap-3 items-start">
+<span class="material-symbols-outlined text-primary/60 text-[20px]" data-icon="verified_user" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+<p>Brand guidelines and persistent formatting rules are currently <strong>inactive</strong>. Click to configure.</p>
+</div>
+</div>
+</div>
+<!-- Footer Action -->
+<div class="p-6 bg-surface-container-low flex flex-col gap-4 border-t border-outline-variant/5">
+<button class="w-full gemini-sparkle text-white py-4 rounded-2xl font-headline font-bold text-md flex items-center justify-center gap-2 hover:opacity-95 active:scale-[0.98] transition-all shadow-lg">
+<span class="material-symbols-outlined" data-icon="magic_button" style="font-variation-settings: 'FILL' 1;">magic_button</span>
+                    Generate Presentation
+                </button>
+<div class="flex items-center justify-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+<span class="text-[11px] font-medium text-[#444746] tracking-wide">Connected to gemini.google.com</span>
+</div>
+</div>
+</div>
+<!-- Navigation Anchors (Docked to right edge of container) -->
+<div class="absolute -right-2 top-1/2 -translate-y-1/2 flex flex-col gap-1.5 p-1.5 bg-white rounded-2xl shadow-xl border border-outline-variant/10 z-10 translate-x-1/2">
+<button class="w-11 h-11 flex items-center justify-center rounded-xl bg-primary-fixed text-[#0b57d0] shadow-sm" title="Create">
+<span class="material-symbols-outlined" data-icon="magic_button" style="font-variation-settings: 'FILL' 1;">magic_button</span>
+</button>
+<button class="w-11 h-11 flex items-center justify-center rounded-xl text-[#444746] hover:bg-surface-container transition-all" title="Edit">
+<span class="material-symbols-outlined" data-icon="edit_note">edit_note</span>
+</button>
+<button class="w-11 h-11 flex items-center justify-center rounded-xl text-[#444746] hover:bg-surface-container transition-all" title="History">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+</button>
+<button class="w-11 h-11 flex items-center justify-center rounded-xl text-[#444746] hover:bg-surface-container transition-all" title="Assets">
+<span class="material-symbols-outlined" data-icon="category">category</span>
+</button>
+</div>
+</div>
+</body></html>
